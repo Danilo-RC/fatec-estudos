@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+  </head>
+  <body>
+    <!-- Não é recomendo utilizar o BR para organizar o FORM, será utilizado CSS para isso -->
+    <form action="#" method="post">
+      <label>Nome Completo</label>
+      <input type="text" name="nome" /> <br />
+      <label>Data Nascimento</label>
+      <input type="date" name="data_nascimento" /> <br />
+      <label>CPF</label>
+      <input type="number" name="cpf" /> <br />
+      <label>Email</label>
+      <input type="email" name="email" /> <br />
+      <label>Senha</label>
+      <input type="password" name="senha" /> <br />
+      <label>Sexo</label>
+      <input type="radio" id="sx_masc" name="sexo" value="masculino" />masculino
+      <input type="radio" id="sx_fem" name="sexo" value="feminino" />feminino
+      <input type="radio" id="sx_outro" name="sexo" value="outro" />outro <br />
+      <label>Cor favorita</label>
+      <input type="color" name="cor" /> <br />
+      <label>Curso</label>
+      <select name="curso">
+        <option>Análise e Desenvolvimento de Sistemas</option>
+        <option>Sistemas de Informação</option>
+        <option>Engenharia de Software</option>
+      </select>
+      <br />
+      <label>Aceito os termos</label>
+      <input type="checkbox" name="termos" /> <br />
+      <label>Comentários</label>
+      <textarea rows="6"></textarea> <br />
+
+      <input type="submit" value="Enviar" />
+    </form>
+  </body>
+</html>
